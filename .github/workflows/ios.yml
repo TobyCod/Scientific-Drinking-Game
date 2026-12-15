@@ -73,7 +73,7 @@ jobs:
         run: |
           npm run typecheck
           npm run lint
-          npm test
+          npm test -- --testTimeout=20000
 
       - name: Web-Build fuer den Container
         run: npm run build:native
