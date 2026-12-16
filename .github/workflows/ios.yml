@@ -23,12 +23,13 @@ on:
   workflow_dispatch:
     inputs:
       runner:
-        description: Mac-Rechner (Intel, falls arm64 keinen Platz bekommt)
+        description: Mac-Rechner (xcode-27 = iOS-27-SDK, ab April 2027 Pflicht)
         type: choice
         default: macos-latest
         options:
           - macos-latest
           - macos-26-intel
+          - xcode-27
 
 concurrency:
   group: ios-testflight
